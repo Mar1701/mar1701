@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #0066cc;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      padding: 15px 30px;
+      gap: 40px;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .navbar a:hover {
+      text-decoration: underline;
+    }
+
+    /* Container */
+    .container {
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin: 20px 0;
+      color: #333;
+    }
+
+    /* Tabel */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+
+    table th {
+      background: #0099ff;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+  <div class="nav-left">Dashboard Admin</div>
+  <div class="nav-center">Kelola Produk</div>
+  <div class="nav-right">Kelola User</div>
+</nav>
+
+<style>
+  .navbar {
+    display: flex;
+    justify-content: space-between; /* kiri & kanan otomatis */
+    align-items: center;
+    background: #007bff; /* contoh warna */
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+  }
+
+  .nav-left {
+    flex: 1;
+    text-align: left;
+  }
+
+  .nav-center {
+    flex: 1;
+    text-align: center;
+  }
+
+  .nav-right {
+    flex: 1;
+    text-align: right;
+  }
+</style>
+
+
+ 
+  <div class="container" id="dashboard">
+    <h2>Panel Admin</h2>
+
+  
+    <h3 id="produk">Kelola Produk</h3>
+    <table>
+      <tr>
+        <th>NO</th>
+        <th>Nama Produk</th>
+        <th>Harga</th>
+        <th>Kategori</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Televisi</td>
+        <td>Rp 10.000.000</td>
+        <td>Elektronik</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Laptop</td>
+        <td>Rp 20.000.000</td>
+        <td>Elektronik</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Smartphone</td>
+        <td>Rp 15.000.000</td>
+        <td>Elektronik</td>
+      </tr>
+    </table>
+
+    
+    <h3 id="user">Kelola Pelanggan</h3>
+    <table>
+      <tr>
+        <th>NO</th>
+        <th>Nama Pelanggan</th>
+        <th>Pesanan</th>
+        <th>Username</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Acek</td>
+        <td>Televisi</td>
+        <td>acekasix</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Beniat</td>
+        <td>Laptop</td>
+        <td>bernatalay</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Romo</td>
+        <td>Smartphone</td>
+        <td>romosulek</td>
+      </tr>
+    </table>
+  </div>
+
+</body>
+</html>
